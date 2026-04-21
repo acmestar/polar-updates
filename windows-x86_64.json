@@ -1,10 +1,10 @@
 {
   "version": "0.1.0",
-  "notes": "初始版本发布",
-  "pub_date": "2026-04-20T00:00:00Z",
+  "notes": "新激活码系统上线",
+  "pub_date": "2026-04-21T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2ZCbFBvV1htZTRON3ExWDRhd1Y3aUZrWHhGY0ZKS2tOT21mK2VoemQvbnZTSy9VU0t5QjZ4VHlJc2NPb2dRcnpUWXZIcVZFcHFLWFA2UEZaZGhwb3pvTXRBVFVEL0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2Njg3ODIzCWZpbGU6U3Rvcnlib2FyZCBEZXNpZ25lcl8wLjEuMF94NjQtc2V0dXAuZXhlCnM4RHF2VkR1ZkRrN3ZvOXVPclJ6SCtkbURMbjhmQUY1b1hmRU9Hbm5udHBZSGh0M1o5M3ZwdFhnYUJLVHkvTElheDNjekErcm04VG5abW1CcnE3akJRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2ZCbFBvV1htZXpaY1NMcGkxZHdmdCtZV1RPUU94Q0NORkRPQjhsOFlYWkVaZHNXTUgwR1RycWhFdTYwYlp6N0RKb1hMaW9KdWgvSUdONlNZZEEvQk00S0lCTHJiSmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2NzM2NjU0CWZpbGU6U3Rvcnlib2FyZCBEZXNpZ25lcl8wLjEuMF94NjQtc2V0dXAuZXhlCkZNaWNkUmxLd3FNcWxVV0J6YWxoQjBkRURwNmZXT2pZd1o4OG9mWk1vSjhzRUhxMWgzaHY4TC83WGJmVUJZbUgza3I4MGpkdGsvbVF5KzBFL2UrM0JRPT0K",
       "url": "https://github.com/acmestar/polar-ai-storyboard/releases/download/v0.1.0/Storyboard%20Designer_0.1.0_x64-setup.exe"
     }
   }
